@@ -1,0 +1,5 @@
+{
+  "name": "NovaTask AI",
+  "description": "一个极具未来感的智能待办清单，利用 Google Gemini 模型实现自然语言任务创建和智能任务拆解。",
+  "requestFramePermissions": []
+}
